@@ -55,8 +55,6 @@ def main():
     
     def encode(s):
         return enc.encode(s) # encoder: take a string, output a list of integers
-    def decode(l):
-        return enc.decode(l) # decoder: take a list of integers, output a string
     
     # create the train and test splits
     n = len(data)
